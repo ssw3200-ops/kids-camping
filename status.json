@@ -1,0 +1,59 @@
+{
+ "sources": {
+  "short": {
+   "base": "202612051100",
+   "grids": 741,
+   "called": 741,
+   "fails": 1,
+   "have": 740
+  },
+  "mid": {
+   "tmFc": "202612050600",
+   "regions": 0
+  },
+  "festival": {
+   "total": 369,
+   "got": 369,
+   "pages": 2,
+   "fields": [
+    "addr1",
+    "addr2",
+    "areacode",
+    "cat1",
+    "cat2",
+    "cat3",
+    "contentid",
+    "contenttypeid",
+    "cpyrhtDivCd",
+    "createdtime",
+    "eventenddate",
+    "eventstartdate",
+    "festivaltype",
+    "firstimage",
+    "firstimage2",
+    "lDongRegnCd",
+    "lDongSignguCd",
+    "lclsSystm1",
+    "lclsSystm2",
+    "lclsSystm3",
+    "mapx",
+    "mapy",
+    "mlevel",
+    "modifiedtime",
+    "progresstype",
+    "sigungucode",
+    "tel",
+    "title",
+    "zipcode"
+   ],
+   "kept": 72
+  }
+ },
+ "errors": [
+  "단기예보 (79, 115): HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=60)"
+ ],
+ "reused": [
+  "camps"
+ ],
+ "updated": "2026-12-05 12:03"
+}
