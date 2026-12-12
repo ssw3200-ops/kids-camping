@@ -1,0 +1,61 @@
+{
+ "sources": {
+  "short": {
+   "base": "202612122000",
+   "grids": 739,
+   "called": 739,
+   "fails": 6,
+   "have": 733
+  },
+  "mid": {
+   "tmFc": "202612121800",
+   "regions": 10
+  },
+  "festival": {
+   "total": 310,
+   "got": 310,
+   "pages": 2,
+   "fields": [
+    "addr1",
+    "addr2",
+    "areacode",
+    "cat1",
+    "cat2",
+    "cat3",
+    "contentid",
+    "contenttypeid",
+    "cpyrhtDivCd",
+    "createdtime",
+    "eventenddate",
+    "eventstartdate",
+    "festivaltype",
+    "firstimage",
+    "firstimage2",
+    "lDongRegnCd",
+    "lDongSignguCd",
+    "lclsSystm1",
+    "lclsSystm2",
+    "lclsSystm3",
+    "mapx",
+    "mapy",
+    "mlevel",
+    "modifiedtime",
+    "progresstype",
+    "sigungucode",
+    "tel",
+    "title",
+    "zipcode"
+   ],
+   "kept": 62
+  }
+ },
+ "errors": [
+  "단기예보 (50, 65): HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=312d648d9f8f9e0dda444ec4dcc49969a656a9f9d67127dba8421ce847704ab1&dataType=JSON&numOfRows=1500&pageNo=1&base_date=20261212&base_time=2000&nx",
+  "단기예보 (51, 128): HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=60)",
+  "단기예보 (52, 82): HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=312d648d9f8f9e0dda444ec4dcc49969a656a9f9d67127dba8421ce847704ab1&dataType=JSON&numOfRows=1500&pageNo=1&base_date=20261212&base_time=2000&nx"
+ ],
+ "reused": [
+  "camps"
+ ],
+ "updated": "2026-12-12 20:29"
+}
