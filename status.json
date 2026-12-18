@@ -1,0 +1,61 @@
+{
+ "sources": {
+  "short": {
+   "base": "202612180800",
+   "grids": 739,
+   "called": 739,
+   "fails": 187,
+   "have": 552
+  },
+  "mid": {
+   "tmFc": "202612180600",
+   "regions": 0
+  },
+  "festival": {
+   "total": 257,
+   "got": 257,
+   "pages": 2,
+   "fields": [
+    "addr1",
+    "addr2",
+    "areacode",
+    "cat1",
+    "cat2",
+    "cat3",
+    "contentid",
+    "contenttypeid",
+    "cpyrhtDivCd",
+    "createdtime",
+    "eventenddate",
+    "eventstartdate",
+    "festivaltype",
+    "firstimage",
+    "firstimage2",
+    "lDongRegnCd",
+    "lDongSignguCd",
+    "lclsSystm1",
+    "lclsSystm2",
+    "lclsSystm3",
+    "mapx",
+    "mapy",
+    "mlevel",
+    "modifiedtime",
+    "progresstype",
+    "sigungucode",
+    "tel",
+    "title",
+    "zipcode"
+   ],
+   "kept": 60
+  }
+ },
+ "errors": [
+  "단기예보 (49, 71): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "단기예보 (49, 72): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "단기예보 (49, 103): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+ ],
+ "reused": [
+  "camps"
+ ],
+ "updated": "2026-12-18 09:58"
+}
